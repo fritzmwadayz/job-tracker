@@ -84,8 +84,8 @@ Use a .env file, set permissions to 600 so only jobtracker user can it.
 - Create a virtual environment sand box. Avoid using system python on the server.
 - As admin.
 ```sh
-sudo -u jobtracker python -m venv /opt/jobtracker/venv
-sudo -u jobtracker /opt/job-tracker/venv/bin/pip install -r /opt/jobtracker/requirements.txt
+sudo -u jobtracker python -m venv /opt/job-tracker/venv
+sudo -u jobtracker /opt/job-tracker/venv/bin/pip install -r /opt/job-tracker/requirements.txt
 ```
 - Environment variable management
 - Create /opt/job-tracker.env
